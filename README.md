@@ -1,16 +1,25 @@
-## Hi there 👋
+# Greetings, I'm RichRoberts437 🛰️
 
-<!--
-**RichRoberts437/RichRoberts437** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught programmer who is into manga
 
-Here are some ideas to get you started:
+> Good morning! Exploring compilers and runtimes. Mostly Rust. Loves meditation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** Elixir, Rust, Go & PostgreSQL, Python & SQL, JavaScript & Node.js, Kotlin, C & Linux
+
+### Fun fact
+
+- ⚡ I have a folder called misc that I never open.
+
+### Off-screen
+
+- Into surfing
+- Will happily debate editor themes
+
+### Who am I
+
+- 🔭 Currently building a notes app
+- 🌱 Learning French and Malay
+
+---
+
+_There are only two hard things in computer science: cache invalidation and naming things. — Phil Karlton_
